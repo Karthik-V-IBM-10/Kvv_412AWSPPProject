@@ -35,6 +35,11 @@ packages:
   gitUrl: https://github.com/prabhakarsag
   gitUsername: Karthik-V-IBM-10
   gitBranch: main
+- name: SIQA_TimeoutTest
+  gitServerName: SIQAGitHubTest_shared
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
 services:
 - serviceName: project.kvv_412awspp.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:mssql
   packages:
@@ -43,6 +48,8 @@ services:
   - name: DADA_ExtendedProperty
     version: "1.0"
   - name: JMS2waySSL
+    version: "1.0"
+  - name: SIQA_TimeoutTest
     version: "1.0"
   - name: SIQAJDBCAdapterTests
     version: "1.0"
@@ -62,6 +69,8 @@ services:
     version: "1.0"
   - name: JMS2waySSL
     version: "1.0"
+  - name: SIQA_TimeoutTest
+    version: "1.0"
   - name: SIQAJDBCAdapterTests
     version: "1.0"
   - name: WmJDBCAdapter
@@ -79,6 +88,8 @@ services:
   - name: DADA_ExtendedProperty
     version: "1.0"
   - name: JMS2waySSL
+    version: "1.0"
+  - name: SIQA_TimeoutTest
     version: "1.0"
   - name: SIQAJDBCAdapterTests
     version: "1.0"
@@ -101,6 +112,8 @@ services:
   - name: DADA_ExtendedProperty
     version: "1.0"
   - name: JMS2waySSL
+    version: "1.0"
+  - name: SIQA_TimeoutTest
     version: "1.0"
   - name: SIQAJDBCAdapterTests
     version: "1.0"
@@ -128,6 +141,8 @@ services:
     version: "1.0"
   - name: JMS2waySSL
     version: "1.0"
+  - name: SIQA_TimeoutTest
+    version: "1.0"
   - name: SIQAJDBCAdapterTests
     version: "1.0"
   - name: WmJDBCAdapter
@@ -145,6 +160,8 @@ services:
   - name: DADA_ExtendedProperty
     version: "1.0"
   - name: JMS2waySSL
+    version: "1.0"
+  - name: SIQA_TimeoutTest
     version: "1.0"
   - name: SIQAJDBCAdapterTests
     version: "1.0"
