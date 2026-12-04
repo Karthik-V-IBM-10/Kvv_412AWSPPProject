@@ -30,6 +30,7 @@ packages:
   gitUsername: manoj-jannu-IBM
   gitBranch: main
 - name: JMS2waySSL
+  version: "1.0"
   gitServerName: kvv_shared
   gitUrl: https://github.com/prabhakarsag
   gitUsername: Karthik-V-IBM-10
@@ -93,6 +94,32 @@ services:
   packages:
   - name: DADA_ExtendedProperty
     version: "1.0"
+- serviceName: project.kvv_412awspp.integrations:JMS_JNDI_SSL
+  packages:
+  - name: Kvv_412AWSPPProject
+    version: "1.0"
+  - name: DADA_ExtendedProperty
+    version: "1.0"
+  - name: JMS2waySSL
+    version: "1.0"
+  - name: SIQAJDBCAdapterTests
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+- serviceName: jms2wayssl_publisher:jms2wayssl_publisher
+  packages:
+  - name: JMS2waySSL
+    version: "1.0"
+- serviceName: pub.jms:send
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1223
 - serviceName: project.kvv_412awspp.integrations:SIQAAdapterFlow
   packages:
   - name: Kvv_412AWSPPProject
