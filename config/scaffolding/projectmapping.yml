@@ -1,6 +1,13 @@
 version: "1.0"
 projectName: Kvv_412AWSPPProject
 runtimes:
+- runtimeAlias: Cloud Designtime
+  assets:
+  - name: tpp Workflow
+    type: workflow
+    uid: fl3ec811cc6bfe49f79e8341da0351d628
+    stepId: a0
+    reference: DADA_ExtendedProperty:maxToStringLength
 - runtimeAlias: kvv_411AWSPP
   assets:
   - name: fld_102798265_stage00.projects.fl40ea0565f653403890fd1f65717c5ee2.integrations:sfTPP
@@ -16,3 +23,8 @@ runtimes:
     uid: fl99cf118c7d5c4ee8a60d660c695a0462
     stepId: a0
     reference: SIQA_TimeoutTest:delayfor180Sec
+  - name: tpp Workflow
+    type: workflow
+    uid: fl3ec811cc6bfe49f79e8341da0351d628
+    stepId: a1
+    reference: DADA_ExtendedProperty:maxToStringLength
