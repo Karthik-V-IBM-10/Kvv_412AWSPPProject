@@ -7,3 +7,7 @@ runtimes:
     type: flow
     stepId: /0
     reference: fld_102798265_stage00.projects.fl40ea0565f653403890fd1f65717c5ee2.WmPackageServiceProvider.SIQACloudStreamsTests:connetorOperations
+  - name: fld_102798265_stage00.projects.fl40ea0565f653403890fd1f65717c5ee2.integrations:dbTPP
+    type: flow
+    stepId: /0
+    reference: fld_102798265_stage00.projects.fl40ea0565f653403890fd1f65717c5ee2.WmPackageServiceProvider.SIQAJDBCAdapterTests.adapterServices:getData
