@@ -11,3 +11,8 @@ runtimes:
     type: flow
     stepId: /0
     reference: fld_102798265_stage00.projects.fl40ea0565f653403890fd1f65717c5ee2.WmPackageServiceProvider.SIQAJDBCAdapterTests.adapterServices:getData
+  - name: 180ert Workflow
+    type: workflow
+    uid: fl99cf118c7d5c4ee8a60d660c695a0462
+    stepId: a0
+    reference: SIQA_TimeoutTest:delayfor180Sec
