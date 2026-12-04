@@ -18,6 +18,12 @@ packages:
   gitUsername: Karthik-V-IBM-10
   gitBranch: main
 - name: SIQAJDBCAdapterTests
+  version: "1.0"
+  gitServerName: SIQAGitHubTest_shared
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
+- name: SIQACloudStreamsTests
   gitServerName: SIQAGitHubTest_shared
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
@@ -35,6 +41,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.kvv_412awspp.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:test
   packages:
   - name: Kvv_412AWSPPProject
@@ -47,6 +57,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.kvv_412awspp.integrations:Copy_SIQAExtendedPropFlow
   packages:
   - name: Kvv_412AWSPPProject
@@ -59,6 +73,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: DADA_ExtendedProperty:maxToStringLength
   packages:
   - name: DADA_ExtendedProperty
@@ -75,6 +93,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.kvv_412awspp.integrations:SIQAExtendedPropFlow
   packages:
   - name: Kvv_412AWSPPProject
@@ -87,6 +109,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 configurationVariables:
   jdbc.SAP TxStore Pool.maxConns: "10"
   jdbcfunc.SAPTxStore.failFastMode: false
